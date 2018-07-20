@@ -19,7 +19,7 @@
 
 Some apps use differnt Ad Networks' SDK (Mostly some local ads providers ex: Vpon in Taiwan) that is not currently supported by MinMinGuard. If you encounter this situation, you can open a new issue on [Github](https://github.com/chiehmin/MinMinGuard/issues) to let me know and I will try to fix it. The issue should contains at least "appname", "download link" and "which page in the app show the ads". If you don't know how to use Github, you can alternatively fill in this [form](https://docs.google.com/forms/d/14D4eWf8QCieiW6eOIRW_YFu6zhO3IURWImiaTmEOWUs/viewform?usp=send_form) and I will create the issue for you.
 
-PS: If you are a developer, you can add the ad network into support by following the [instructions here](https://github.com/chiehmin/MinMinGuard#adding-support-for-a-new-ad-network).
+PS: If you are a developer, you can add the ad network into support by following the [instructions here](https://github.com/chiehmin/MinMinGuard#adding-a-new-ad-network-into-support).
 
 ***Q: Why ads in websites is still showing?***    
 
